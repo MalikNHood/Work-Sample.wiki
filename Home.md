@@ -1,4 +1,4 @@
-#Idrinth's Dream Framework Documentation
+# Idrinth's Dream Framework Documentation
 
 User "Idrinth" of Nexusmods has graced the community with an extension to the game ***Skyrim Special Edition***.
 
