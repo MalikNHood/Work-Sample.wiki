@@ -1,5 +1,3 @@
-# Documentation for "Idrinth's Dream Framework"
-
 User "Idrinth" of Nexusmods has graced the community with an extension to the game ***Skyrim Special Edition***.
 
 This mod allows for the player character to experience a "dream" after sleeping in the game. "Dreams" can apply effects and story-telling elements, aiding the player's experience while playing.
